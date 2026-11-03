@@ -1,3 +1,5 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H5L629ZHNX)
+
 <p align="center"><img src="art/icon.png" alt="JSRF Unleashed for the PS5" width="320"></p>
 
 # JSRF Unleashed for the PlayStation 5
